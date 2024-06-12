@@ -11,4 +11,4 @@ Welcome to the DiscordWebHooks wiki!
    3. ![GettingWebhookUrl](https://github.com/TheLsbt/DiscordWebHooks/assets/141819348/b05af915-c95d-438f-92ec-6390dfbe442b)
 
 
-3. [Sending a simple message](https://github.com/TheLsbt/DiscordWebHooks/wiki/Home/_edit#sending-a-simple-message)
+3. [Sending a simple message](https://github.com/TheLsbt/DiscordWebHooks/wiki/Snippets#sending-a-simple-message)
