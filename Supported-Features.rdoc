@@ -1,5 +1,0 @@
-Setup
-
-1. Download and install DiscordWebHooksForGodot into a Godot Project into the addons directory.
-2. Create a discord web hook
-3. 
