@@ -1,7 +1,7 @@
 Welcome to the DiscordWebHooks wiki!
 
-> [!NOTE]
-> Be sure to check the [supported features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Supported-Features) to ensure that this is the right plugin for you.
+> [!WARN]
+> Be sure to check the [unsupported features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Features/_edit#unsupported-features) to ensure that this is the right plugin for you.
 
 ## Installing this plugin
 1. Download and install into a Godot project
