@@ -1,6 +1,6 @@
 Wiki
 - [Home](https://github.com/TheLsbt/DiscordWebHooks/wiki)
-  - [Supported Features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Supported-Features)
+  - [Features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Features)
 - Tutorials
   - Sending a simple message
   - Code snippets
