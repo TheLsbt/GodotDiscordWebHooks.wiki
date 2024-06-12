@@ -1,7 +1,7 @@
 Welcome to the DiscordWebHooks wiki!
 
-> [!WARN]
-> Be sure to check the [unsupported features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Features/_edit#unsupported-features) to ensure that this is the right plugin for you.
+> [!WARNING]
+> Be sure to check the [unsupported features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Features#unsupported-features) to ensure that you can use this plugin efficiently.
 
 ## Installing this plugin
 1. Download and install into a Godot project
@@ -58,8 +58,7 @@ Now that you know how to send simple messages try [sending an embed](https://git
  var webhook := DiscordWebHook.new(WEBHOOK_URL)
 
  # Create the embed object and set some properties
- var embed := DiscordWebHook.WebHookEmbed.new()
- webhook.add_embed(embed)
+ var embed = webhook.add_embed(embed)
  embed.set_title("An awesome title") 
  embed.set_description("This is my embeds description")
  embed.set_color(Color.RED)
