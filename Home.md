@@ -1,3 +1,4 @@
 Welcome to the DiscordWebHooks wiki!
 
-Be sure to check #Supported Features
+> [!NOTE]
+> Be sure to check the [supported features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Supported-Features) to ensure that this is the right plugin for you.
