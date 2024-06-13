@@ -12,8 +12,11 @@
      object. If in future updates uploading gets supported the Attachment Object will be added.
  
  - **Some embed features**
+   - These are unsupported by discord itself and as such are nowhere to be found in the ****GodotDiscordWebHooks**** api.
    - For the webhook embed objects, you can set every field except type (it will be rich regardless of if you try to set it), provider, video, and any 
      height, width, or proxy_url values for images.
+ - **Webhooks in threads**
+   - Sending a webhook message in discord threads is not supported, this feature is very likely to be implemented.
 
 # Supported features
  - **Message**
@@ -21,6 +24,7 @@
    - [x] tts message
    - [x] Webhook profile picture
    - [x] Webhook username
+   - [x] Supressing notifications and embeds (Message Flags)
 
  - **Embed**
     - [x] Title
