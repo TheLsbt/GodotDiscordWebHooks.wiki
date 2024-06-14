@@ -54,3 +54,20 @@ Now that you know how to send simple messages try [sending an embed](https://git
   printerr(response.error)
 ```
 ![image](https://github.com/TheLsbt/DiscordWebHooks/assets/141819348/d0c18557-b0a7-4fee-9b0f-c0fb41ab0644)
+
+## Sending a Poll
+1. Create a new DiscordWebHook object
+```gdscript
+ var webhook := DiscordWebHook.new(WEBHOOK_URL)
+```
+2. call the add_poll method
+```gdscript
+ var webhook := DiscordWebHook.new(WEBHOOK_URL)
+
+ # Create the embed object and set some properties
+ webhook.add_poll(
+    "Question", ["Awnser 1", "Awnser 2", "Awnser 3"], 1, true
+ )
+ webhook.post()
+```
+![image](https://github.com/TheLsbt/GodotDiscordWebHooks/assets/141819348/33636129-6c62-4549-80ac-cc10c3c5b581)
