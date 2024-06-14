@@ -68,6 +68,13 @@ Now that you know how to send simple messages try [sending an embed](https://git
  webhook.add_poll(
     "Question", ["Awnser 1", "Awnser 2", "Awnser 3"], 1, true
  )
- webhook.post()
+ var response: DiscordWebHook.Response = webhook.post()
+
+ # Error detection
+ if response.error == null:
+  print("Message sent sucessfully")
+ else:
+  printerr(response.error)
+
 ```
 ![image](https://github.com/TheLsbt/GodotDiscordWebHooks/assets/141819348/33636129-6c62-4549-80ac-cc10c3c5b581)
