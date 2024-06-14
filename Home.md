@@ -1,3 +1,6 @@
+
+![OIP (2)](https://github.com/TheLsbt/GodotDiscordWebHooks/assets/141819348/6e9a05a1-a43d-449f-a8a2-a1c713737359)
+
 > [!WARNING]
 > Be sure to check the [unsupported features](https://github.com/TheLsbt/DiscordWebHooks/wiki/Features#unsupported-features) to ensure that you can use this plugin efficiently.
 
