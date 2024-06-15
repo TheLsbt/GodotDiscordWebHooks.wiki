@@ -25,41 +25,34 @@ This page will tell you everything you need to know!
 | tts             | tts: bool         | True if this is a TTS message, Chainableᵗᵐ                                 | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
 | flags           | flags: int        | MESSAGE_FLAGS combined as a bitfield (VALUE1 ^ VALUE2), Chainableᵗᵐ        | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
 | add_embed       |                   | Creates a DiscordWebHook.WebHookEmbed, and returns it                      | [DiscordWebHook.WebHookEmbed](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookwebhookenum)
-| add_poll        | question: String, awnsers: PackedStringArray, duration: int, emojis: PackedStringArray = [], Chainableᵗᵐ | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
-| post     |  | Posts the message| A poll! |  [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
-| edit     | message_id: String | Edits the message at message_id using the current data | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
+| add_poll        | question: String, awnsers: PackedStringArray, duration: int, emojis: PackedStringArray = [], Chainableᵗᵐ | A poll | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
+| post     |  | Posts the message| [DiscordWebHook.Response](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookresponse) 
+| edit     | message_id: String | Edits the message at message_id using the current data | [DiscordWebHook.Response](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookresponse)
 | delete    | message_id: String | Deletes the message at message_id, returns true if the delete was successful | bool
-| Get       | message_id: String | Gets the message at message_id | bool
-
+| Get       | message_id: String | Gets the message at message_id | [DiscordWebHook.Response](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookresponse)
+| replace_using_response | response: [DiscordWebHook.Response](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookresponse)| Takes the properties and sets them from a response | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
+| close_connection | | Closes the connection to godot | |
 
 ## DiscordWebHook.Response
 ### Variables
 | Variable          | Type                       | Description                                                           
 |:------------------|:---------------------------|:---------------------------------------------
-| code              |
-| code              |
-| code              |
-| code              |
-
-var : int = -1
-	var headers: Dictionary = {}
-	var body: PackedByteArray = []
-	var error = null
-
-	# Determine if this response was chunked
-	var chunked := false
-
-	var channel_id := ""
-	var message_id := ""
-	var message_content := ""
-	var message_embeds: Array = []
-	var message_tts := false
-	var message_flags := 0
-	var message_poll: Dictionary = {}
+| code              | int                        |
+| headers           | Dictionary                 |
+| error             |                            |
+| body              | PackedByteArray            |
+| chunked           | bool                       | Indicates whether the massage was chunked, not used
+| channel_id        | String                     | The channel id where the message was sent
+| message_id        | String                     | The message id 
+| message_content   | String                     | 
+| message_embeds    | Array                      |
+| message_tts       | bool                       |
+| message_flags     | int                        |
+| message_poll      | Dictionary                 | 
 
 
 
-## DiscordWebHook.WebHookEnum
+## DiscordWebHook.WebHookEmbed
 > [!TIP]
 > This class is a constant inside of [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
 ### Methods
