@@ -3,19 +3,27 @@
 This page will tell you everything you need to know!
 
 >[!TIP]
-> Chainableᵗᵐ means that a function will return `self`
+> What does Chainableᵗᵐ mean?\
+> This indicates that a function will return `self` so you can chain them
+
+>[!TIP]
+> The way headers are labelled here is the same way to get them in Godot\
+> Eg. DiscordWebHook.Response\
+>‎ ‎ ‎ ‎ ‎ ‎ ‎ ^^^^^^^^^^ ‎ ‎ ‎ ^^^^\
+>‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎ ‎ Global Class‎‎ ‎ ‎ ‎‎ ‎Local Class\
+> This is done to not expose many classes to your Godot project keeping it clean!
 
 ## DiscordWebHook
 ### Enums
 | Name                                | Value           | Description                                    |
 |:------------------------------------|:----------------|:-----------------------------------------------|
-| MESSAGE_FLAGS.SUPPRESS_EMBEDS       | 1<<2            |
-| MESSAGE_FLAGS.SUPRESS_NOTIFICATIONS | 1<<12           |
+| MESSAGE_FLAGS.SUPPRESS_EMBEDS       | 1<<2            | Do not include any embeds when serializing this message
+| MESSAGE_FLAGS.SUPRESS_NOTIFICATIONS | 1<<12           | This message will not trigger push and desktop notifications
 	
 ### Methods
 > [!CAUTION]
 > When sending emojis only custom emojis seem to work! The only way to send custom emojis with a poll is to send its id.
-> Get a custom emoji's id by typing "\\:custom_emoji_name:" without the quotes. The number you see is the id of your custom emoji.
+> To get a custom emoji's id by typing "\\:custom_emoji_name:" without the quotes. The number you see is the id of your custom emoji.
 
 | Member          | Arguments         | Description                                                                | Returns              
 |:----------------|:------------------|:---------------------------------------------------------------------------|:------------------------------
@@ -31,16 +39,19 @@ This page will tell you everything you need to know!
 | delete    | message_id: String | Deletes the message at message_id, returns true if the delete was successful | bool
 | Get       | message_id: String | Gets the message at message_id | [DiscordWebHook.Response](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookresponse)
 | replace_using_response | response: [DiscordWebHook.Response](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhookresponse)| Takes the properties and sets them from a response | [DiscordWebHook](https://github.com/TheLsbt/GodotDiscordWebHooks/wiki/Docs#discordwebhook)
-| close_connection | | Closes the connection to godot | |
+| close_connection | | Closes the connection to discord | | void
+
+> [!NOTE]
+> You only need to call close connection when you no longer need it, there's no need to free a DiscordWebHook object because it is reference counted, see [Godot Doc's on RefCounted objects](https://docs.godotengine.org/en/latest/classes/class_refcounted.html)
 
 ## DiscordWebHook.Response
 ### Variables
 | Variable          | Type                       | Description                                                           
 |:------------------|:---------------------------|:---------------------------------------------
-| code              | int                        |
-| headers           | Dictionary                 |
-| error             |                            |
-| body              | PackedByteArray            |
+| code              | int                        | The response code
+| headers           | Dictionary                 | The response headers
+| error             |                            | An error stored in a string, to check for errors just type `if response.error != null`
+| body              | PackedByteArray            | The body of the response, call `text()` to get a human readable version
 | chunked           | bool                       | Indicates whether the massage was chunked, not used
 | channel_id        | String                     | The channel id where the message was sent
 | message_id        | String                     | The message id 
@@ -50,7 +61,11 @@ This page will tell you everything you need to know!
 | message_flags     | int                        |
 | message_poll      | Dictionary                 | 
 
-
+### Methods
+| Member          | Arguments         | Description                                                                | Returns              
+|:----------------|:------------------|:---------------------------------------------------------------------------|:------------------------------
+| text            |                   | Coverts `body` into a string and returns it                                | String
+| parse           |                   | Reads `body` as a Dictionary and parses the response from discord          | void
 
 ## DiscordWebHook.WebHookEmbed
 > [!TIP]
